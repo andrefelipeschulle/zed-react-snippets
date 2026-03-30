@@ -35,7 +35,7 @@ Abaixo segue a lista com os Snippets disponíveis e os gatilhos para cada um. O 
 
 |    Gatilho | Conteúdo                                                                                | Linguagens      |
 | ---------: | --------------------------------------------------------------------------------------- | --------------- |
-|   `rfc →` | Cria um Componente **Functional** para React                                            | .js, .jsx, .tsx |
+|   `rfc →` | Cria um Componente **Functional** para React                                            | .tsx |
 |  `rfct →` | Cria um Componente **Functional** para React com **Types** do Typescript                | .tsx            |
 | `rfctc →` | Cria um Componente **Functional** para React com **Children** e **Types** do Typescript | .tsx            |
 | `rhus →` | Cria um Hook **useState** para React | .tsx            |

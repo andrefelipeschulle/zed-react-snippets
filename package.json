@@ -1,6 +1,6 @@
 {
   "name": "@brainylab/zed-react-snippets",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "A collection of useful React + TypeScript snippets for Zed editor",
   "type": "module",
   "scripts": {
