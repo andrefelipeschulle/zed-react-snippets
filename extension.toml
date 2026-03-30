@@ -1,0 +1,8 @@
+id = "brainylab-react-snippets"
+name = "React Snippets"
+version = "0.0.1"
+schema_version = 1
+authors = ["BrainyLab Development"]
+description =  "An extension of snippets to generate React code snippets."
+repository = "https://github.com/brainylab/zed-react-snippets"
+snippets = "./snippets/tsx.json"

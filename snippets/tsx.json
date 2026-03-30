@@ -1,0 +1,67 @@
+{
+  "Functional Component": {
+    "prefix": "rfc",
+    "body": [
+      "import React from 'react';",
+      "",
+      "export function ${1:ComponentName}() {",
+      "  return (",
+      "    <div>",
+      "      $0",
+      "    </div>",
+      "  );",
+      "};"
+    ],
+    "description": "React Functional Component"
+  },
+  "Functional Component With Type": {
+    "prefix": "rfct",
+    "body": [
+      "import React from 'react';",
+      "",
+      "type ${1:ComponentName}Props = {",
+      "  ",
+      "};",
+      "",
+      "export function ${1:ComponentName}(props: ${1:ComponentName}Props) {",
+      "  return (",
+      "    <div>",
+      "  $0",
+      "    </div>",
+      "  );",
+      "};"
+    ],
+    "description": "React Functional Component With Type"
+  },
+  "Functional Component With Type and Children": {
+    "prefix": "rfctc",
+    "body": [
+      "import React from 'react';",
+      "",
+      "import type { ReactNode } from 'react'",
+      "",
+      "type ${1:ComponentName}Props = {",
+      "  children: ReactNode;",
+      "};",
+      "",
+      "export function ${1:ComponentName}({children}: ${1:ComponentName}Props) {",
+      "  return (",
+      "    <div>",
+      "     {children}",
+      "    </div>",
+      "  );",
+      "};"
+    ],
+    "description": "React Functional Component With Type"
+  },
+  "useState Hook": {
+    "prefix": "rhus",
+    "body": ["", "const [${1:state}, set${1:state}] = useState();", ""],
+    "description": "useState Hook with TypeScript"
+  },
+  "useEffect Hook run once at mount": {
+    "prefix": "rhue",
+    "body": ["", "useEffect(() => {", "  $0", "}, []);", ""],
+    "description": "useEffect Hook runs once at mount"
+  }
+}
